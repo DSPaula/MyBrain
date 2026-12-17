@@ -49,7 +49,7 @@ class SaveBookmarkActivity : ComponentActivity() {
             }
             .setOnCancelListener { finish() }
             .create()
-        dialog.setOnShowListener { dialog.window?.decorView?.filterTouchesWhenObscured = true }
+        dialog.setOnShowListener { dialog.window?.decorView?.setFilterTouchesWhenObscured(true) }
         dialog.show()
     }
 }
