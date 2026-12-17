@@ -40,4 +40,9 @@
     <string name="add_to_tasks">Add to tasks</string>
     <string name="add_task_to_my_brain">Add task to My Brain</string>
     <string name="exception_stack_trace_copied">Exception stack trace copied to clipboard</string>
+    <string name="confirm_shared_content_title">Confirm shared content</string>
+    <string name="confirm_save_note_message">Another app wants to add this note to My Brain:\n\n%1$s\n\nSave it?</string>
+    <string name="confirm_save_task_message">Another app wants to add this task to My Brain:\n\n%1$s\n\nSave it?</string>
+    <string name="confirm_save_bookmark_message">Another app wants to add this bookmark to My Brain:\n\n%1$s\n\nSave it?</string>
+    <string name="share_save_failed">The shared content could not be saved.</string>
 </resources>

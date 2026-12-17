@@ -125,13 +125,10 @@
             android:autoRemoveFromRecents="true"
             android:excludeFromRecents="true"
             android:exported="true"
-            android:noHistory="true"
-            android:theme="@android:style/Theme.NoDisplay">
+            android:theme="@style/Theme.MyBrain">
             <intent-filter android:label="@string/save_bookmark">
                 <action android:name="android.intent.action.SEND" />
-
                 <category android:name="android.intent.category.DEFAULT" />
-
                 <data android:mimeType="text/plain" />
             </intent-filter>
         </activity>
@@ -140,13 +137,10 @@
             android:autoRemoveFromRecents="true"
             android:excludeFromRecents="true"
             android:exported="true"
-            android:noHistory="true"
-            android:theme="@android:style/Theme.NoDisplay">
+            android:theme="@style/Theme.MyBrain">
             <intent-filter android:label="@string/add_to_tasks">
                 <action android:name="android.intent.action.SEND" />
-
                 <category android:name="android.intent.category.DEFAULT" />
-
                 <data android:mimeType="text/plain" />
             </intent-filter>
         </activity>
@@ -155,13 +149,10 @@
             android:autoRemoveFromRecents="true"
             android:excludeFromRecents="true"
             android:exported="true"
-            android:noHistory="true"
-            android:theme="@android:style/Theme.NoDisplay">
+            android:theme="@style/Theme.MyBrain">
             <intent-filter android:label="@string/add_note">
                 <action android:name="android.intent.action.SEND" />
-
                 <category android:name="android.intent.category.DEFAULT" />
-
                 <data android:mimeType="text/plain" />
             </intent-filter>
         </activity>
